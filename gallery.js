@@ -27,10 +27,17 @@ function unDo() {
 }
 function TabIndex(){
     var images = document.getElementsByClassName("preview");
-    for(var i=0;i< images.length;i++){
-    images[i].setAttribute("tabindex","0");
-    images[i].addEventListener("focus", function() { upDate(this); });
-        images[i].addEventListener("blur", function() { unDo(); });
+    for(var i = 0; i < images.length; i++){
+        images[i].setAttribute("tabindex", "0");
+        images[i].addEventListener("focus", function() {
+            console.log("FOCUS FIRED on: " + this.alt);
+            this.style.border = "5px solid red";
+            upDate(this);
+        });
+        images[i].addEventListener("blur", function() {
+            this.style.border = "none";
+            unDo();
+        });
     }
 }
 
