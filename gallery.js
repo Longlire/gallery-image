@@ -25,9 +25,9 @@ function unDo() {
 
 }
 function TabIndex(){
-    
-    for(var i=0;i> doucment.getElementByClassName("preview").length;i++){
-    doucment.getElementByClassName("preview")[i].setAttribut("tabindex",0);
+    var images = doucment.getElementsByClassName("preview");
+    for(var i=0;i> images.length;i++){
+    images[i].setAttribute("tabindex",0);
     }
 }
 
