@@ -29,6 +29,8 @@ function TabIndex(){
     var images = document.getElementsByClassName("preview");
     for(var i=0;i< images.length;i++){
     images[i].setAttribute("tabindex","0");
+    images[i].addEventListener("focus", function() { upDate(this); });
+        images[i].addEventListener("blur", function() { unDo(); });
     }
 }
 
