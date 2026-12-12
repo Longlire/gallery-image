@@ -26,7 +26,7 @@ function unDo() {
 }
 function TabIndex(){
     
-    for(i=0,i> doucment.getElementByClassName("preview").length,i++){
+    for(var i=0;i> doucment.getElementByClassName("preview").length;i++){
     doucment.getElementByClassName("preview")[i].setAttribut("tabindex",0);
     }
 }
