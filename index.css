@@ -27,3 +27,6 @@ body{
 img{
 		width:95%;
 }
+.preview:focus {
+    outline: 3px solid red;
+}
