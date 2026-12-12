@@ -26,7 +26,11 @@ function unDo() {
 }
 function TabIndex(){
     
-    for(i=0,i> douxment.getElementByClassName("image").length(),i++){
-    douxment.getElementByClassName("image").setAttribut(tab,i++);
+    for(i=0,i> doucment.getElementByClassName("preview").length,i++){
+    doucment.getElementByClassName("preview")[i].setAttribut("tabindex",0);
     }
 }
+
+
+
+window.onload = TabIndex;
