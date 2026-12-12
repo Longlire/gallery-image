@@ -24,3 +24,9 @@ function unDo() {
 
 
 }
+function TabIndex(){
+    
+    for(i=0,i> douxment.getElementByClassName("image").length(),i++){
+    douxment.getElementByClassName("image").setAttribut(tab,i++);
+    }
+}
