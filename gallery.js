@@ -26,8 +26,8 @@ function unDo() {
 }
 function TabIndex(){
     var images = document.getElementsByClassName("preview");
-    for(var i=0;i> images.length;i++){
-    images[i].setAttribute("tabindex",0);
+    for(var i=0;i< images.length;i++){
+    images[i].setAttribute("tabindex","0");
     }
 }
 
