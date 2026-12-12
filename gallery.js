@@ -25,7 +25,7 @@ function unDo() {
 
 }
 function TabIndex(){
-    var images = doucment.getElementsByClassName("preview");
+    var images = doucement.getElementsByClassName("preview");
     for(var i=0;i> images.length;i++){
     images[i].setAttribute("tabindex",0);
     }
